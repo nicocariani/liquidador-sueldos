@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Liquidador de Sueldos</title>
+<link rel="stylesheet" href="app/estilos.css">
+</head>
+<body>
+<div id="app">
+  <aside id="menu">
+    <div class="marca"><span class="logo">$</span><div>Liquidador<small>de sueldos</small></div></div>
+    <nav>
+      <div class="grupo">Mes</div>
+      <button data-vista="inicio"><i data-ico="inicio"></i><span>Inicio</span></button>
+      <button data-vista="liquidar"><i data-ico="liquidar"></i><span>Liquidar mes</span></button>
+      <button data-vista="empleados"><i data-ico="empleados"></i><span>Empleados</span></button>
+      <div class="grupo">Configuración</div>
+      <button data-vista="empresas"><i data-ico="empresas"></i><span>Empresas</span></button>
+      <button data-vista="convenios"><i data-ico="convenios"></i><span>Convenios y escalas</span></button>
+      <button data-vista="parametros"><i data-ico="parametros"></i><span>Parámetros</span></button>
+      <button data-vista="correo"><i data-ico="correo"></i><span>Envío por mail</span></button>
+      <button data-vista="datos"><i data-ico="datos"></i><span>Datos y respaldo</span></button>
+    </nav>
+    <div class="pie" id="pie-menu"></div>
+  </aside>
+  <div id="cuerpo">
+    <header id="barra">
+      <label class="sel-empresa">Empresa <select id="sel-empresa"></select></label>
+      <label>Período <input type="month" id="sel-periodo"></label>
+      <span id="estado">Sin guardar</span>
+    </header>
+    <main id="vista"></main>
+  </div>
+</div>
+
+<div id="modal" hidden>
+  <div class="modal-caja">
+    <div class="modal-cab"><h3 id="modal-titulo"></h3><button class="x" data-cerrar title="Cerrar">×</button></div>
+    <div class="modal-cuerpo" id="modal-cuerpo"></div>
+    <div class="modal-pie" id="modal-pie"></div>
+  </div>
+</div>
+<div id="toast" hidden></div>
+
+<script src="app/jspdf.umd.min.js"></script>
+<script src="app/calc.js"></script>
+<script src="app/recibo.js"></script>
+<script src="app/almacen.js"></script>
+<script src="app/envio.js"></script>
+<script src="app/script-gmail.js"></script>
+<script src="app/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+# Nunca subir datos reales
+datos.json
+respaldos/
+Recibos/
+*.xlsm
+*.xlsx
+Para compartir/
+respaldo-antes-rediseno/
+Claude outputs/
+
+# Pruebas con datos de personas reales: solo en la PC del estudio
+pruebas/caso-real-*

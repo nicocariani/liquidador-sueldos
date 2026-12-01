@@ -1,0 +1,31 @@
+LIQUIDADOR DE SUELDOS — versión de prueba
+==========================================
+
+CÓMO ABRIRLO
+1. Descomprimí el .zip en una carpeta tuya (por ejemplo en tu OneDrive).
+2. Abrí "Liquidador.html" con doble clic. Tiene que abrirse con Microsoft Edge o Google Chrome
+   (si se abre con otro navegador: clic derecho > Abrir con > Edge o Chrome).
+   Brave, Opera y Firefox NO sirven: no permiten guardar en carpetas.
+3. No necesita internet ni instalar nada (internet solo para enviar mails).
+
+PRIMERA VEZ
+- Tocá "Cargar datos de ejemplo" para ver dos empresas de prueba.
+- "Elegir carpeta de datos": creá una carpeta nueva y vacía (por ejemplo "Datos" dentro de la
+  carpeta del liquidador) y elegí esa. No elijas Escritorio, Documentos ni Descargas.
+  Cuando el navegador pregunte, elegí "Editar archivos" / "Permitir".
+- Cada vez que lo abras, el navegador pide confirmar el acceso a la carpeta: botón "Permitir acceso".
+
+ENVÍO POR MAIL
+- Mientras sea una prueba, dejá la opción "Dejar en Borradores" y usá tu propio mail como mail
+  de los empleados de ejemplo, así no le llega nada a nadie.
+
+QUÉ PROBAR (y contarme cómo te fue)
+1. Liquidar un mes de un cliente real que conozcas y comparar con el Excel que usamos hoy:
+   ¿da lo mismo? Si no, ¿en qué concepto difiere?
+2. Cargar novedades (vacaciones, ausencias, horas extra, adelantos).
+3. Ver los recibos y guardar los PDF: ¿se ven bien? ¿falta algo en el recibo?
+4. ¿Cuánto tardaste comparado con hacerlo en Excel?
+5. ¿Qué te confundió, qué falta y qué te molestó?
+
+Mandá los comentarios a Nico, con una captura si algo falla. Si aparece un cartel de error,
+copiá el "Detalle técnico" que muestra.
